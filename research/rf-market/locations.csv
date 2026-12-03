@@ -1,0 +1,142 @@
+brand,city,kind,source_url,as_of,confidence,notes
+Yandex Cloud,Москва,hq,https://yandex.cloud/ru/about,2026-12-02,high,"ООО Яндекс.Облако, ул. Льва Толстого 16; города ЦОД РФ в docs/about не раскрыты"
+Cloud.ru,Москва,hq,https://cloud.ru/contacts,2026-12-02,high,"2-я Звенигородская 28"
+Cloud.ru,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"ЦОД IXcellerate, Сколково, DataPro, 3data, ММТС-9 (Москва)"
+VK Cloud,Москва,hq,https://cloud.vk.ru/contacts,2026-12-02,high,"Ленинградский пр-т 39 стр 79, VK Tech"
+VK Cloud,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"ЦОД Goznak, DataLine NORD4, Медведково (Москва); QazCloud (KZ)"
+MWS,Москва,hq,https://mws.ru/contacts,2026-12-02,high,"пр-т Андропова 18 к9, БЦ Декарт"
+MWS,Санкт-Петербург,hq,https://mws.ru/contacts,2026-12-02,high,"офис: Малый пр-т ВО 54 к4, БЦ Беринг"
+Selectel,Санкт-Петербург,hq,https://selectel.ru/about/,2026-12-02,high,"ул. Цветочная 21 лит А"
+Selectel,Москва,hq,https://selectel.ru/about/,2026-12-02,high,"офис: ул. Берзарина 36 стр 3"
+Selectel,Санкт-Петербург,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"ЦОД Цветочная 1-2"
+Selectel,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"ЦОД Берзарина, DataPro"
+Selectel,Дубровка,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"ЦОД Дубровка 1-2-3 (Ленинградская область)"
+Selectel,Новосибирск,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"ЦОД Nextremum (Новосибирск)"
+M1Cloud,,hq,https://investors.selectel.ru/selectel-soobshhaet-o-priobretenii-oblachnogo-provajdera-m1cloud/,2026-12-02,low,"город/ЦОД не раскрыты в снятых источниках; бренд Selectel (куплен 2026)"
+Т1 Облако,Москва,hq,https://t1-cloud.ru/,2026-12-02,high,"Ленинградский пр-т 36 стр 41"
+Т1 Облако,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"ЦОД DataPro, Остаповский, Медведково, IXcellerate MOS5 (Москва)"
+Softline,Москва,hq,https://cloud.softline.ru/,2026-12-02,medium,"ПАО Софтлайн; тел. 8 495 232-00-23 (Москва); города 9 ЦОД (6 РФ) не раскрыты"
+beeline cloud,,hq,https://cloud.beeline.ru/cloud-services/cloud-compute/,2026-12-02,low,"хост недоступен (TLS: unable to verify first certificate); ЦОД Oxygen (CNews), город не подтверждён"
+Timeweb Cloud,Иннополис,hq,https://timeweb.cloud/contacts,2026-12-02,high,"ООО ТАЙМВЭБ.КЛАУД, Республика Татарстан, Иннополис, ул. Университетская 7"
+Timeweb Cloud,Москва,dc,https://timeweb.cloud/services/cloud-servers,2026-12-02,high,"локация MSK (срез A)"
+Timeweb Cloud,Санкт-Петербург,dc,https://timeweb.cloud/services/cloud-servers,2026-12-02,high,"локация СПб (срез A)"
+Timeweb Cloud,Новосибирск,dc,https://timeweb.cloud/services/cloud-servers,2026-12-02,high,"локация Новосибирск (срез A)"
+RCloud by 3data,Москва,hq,https://3data.ru/,2026-12-02,medium,"3data, тел. +7 495; Москва"
+RCloud by 3data,Москва,dc,https://3data.ru/,2026-12-02,medium,"ЦОД 3data (М8 и др., Москва); CNews: НР26, Э2, М8, У8, АМ69"
+RCloud by 3data,Московская область,dc,https://3data.ru/,2026-12-02,medium,"ЦОД Б17 (Московская область)"
+RTCloud,Москва,hq,https://rt-dc.ru/,2026-12-02,high,"АО ЦХД, Ленинградский пр-т 35 стр 1"
+RTCloud,Москва,dc,https://rt-dc.ru/about/data-tsentry/,2026-12-02,high,"сеть Ростелеком-ЦОД"
+RTCloud,Санкт-Петербург,dc,https://rt-dc.ru/about/data-tsentry/,2026-12-02,high,
+RTCloud,Екатеринбург,dc,https://rt-dc.ru/about/data-tsentry/,2026-12-02,high,
+RTCloud,Новосибирск,dc,https://rt-dc.ru/about/data-tsentry/,2026-12-02,high,
+RTCloud,Нижний Новгород,dc,https://rt-dc.ru/about/data-tsentry/,2026-12-02,high,"Н. Новгород"
+RTCloud,Удомля,dc,https://rt-dc.ru/about/data-tsentry/,2026-12-02,high,
+RTCloud,Тольятти,dc,https://rt-dc.ru/about/data-tsentry/,2026-12-02,high,
+RTCloud,Адлер,dc,https://rt-dc.ru/about/data-tsentry/,2026-12-02,high,
+RTCloud,Хабаровск,dc,https://rt-dc.ru/about/data-tsentry/,2026-12-02,high,
+RTCloud,Владивосток,dc,https://rt-dc.ru/about/data-tsentry/,2026-12-02,high,
+RTCloud,Красноярск,dc,https://www.rtcloud.ru/,2026-12-02,medium,"расширение (срез A)"
+RTCloud,Тюмень,dc,https://www.rtcloud.ru/,2026-12-02,medium,"расширение (срез A)"
+Турбо Облако,Москва,hq,https://rt-dc.ru/,2026-12-02,medium,"бренд Ростелеком-ЦОД (АО ЦХД), Москва"
+Турбо Облако,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"DataLine OST/Nord, Москва-I/II/III, М9"
+Турбо Облако,Санкт-Петербург,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"СПб"
+Турбо Облако,Екатеринбург,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"Екб"
+Турбо Облако,Новосибирск,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"Нск"
+Турбо Облако,Удомля,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,
+МегаФон Облако,Новосибирск,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"собственный ЦОД МегаФона"
+МегаФон Облако,Хабаровск,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"собственный ЦОД МегаФона"
+МегаФон Облако,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"ЦОД DataLine, DataSpace (Москва)"
+МегаФон Облако,,hq,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,low,"cloud.megafon.ru недоступен (срез A); головной офис МегаФон Москва не подтверждён страницей"
+Linx Cloud,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"Linx Datacenter Москва"
+Linx Cloud,Санкт-Петербург,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"Linx Datacenter Санкт-Петербург"
+Linx Cloud,,hq,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,low,"linx.cloud недоступен (срез A); город штаб-квартиры не установлен"
+Servers.ru,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"ЦОД MOW3, MOW2 (MOW — Москва)"
+Servers.ru,,hq,https://www.servers.ru/,2026-12-02,low,"servers.ru — заглушка Selectel (срез A); город не установлен"
+K2 Cloud,Москва,hq,https://k2.cloud/contacts,2026-12-02,medium,"К2Тех; тел. +7 495 (Москва); адрес на contacts не указан"
+K2 Cloud,Москва,dc,https://k2.cloud/about,2026-12-02,high,"3 зоны доступности"
+K2 Cloud,Санкт-Петербург,dc,https://k2.cloud/about,2026-12-02,high,"1 зона доступности"
+ITGLOBAL.COM,Санкт-Петербург,hq,https://itglobal.com/ru-ru/,2026-12-02,high,"Литейный пр-т 26 оф 523 (schema.org)"
+ITGLOBAL.COM,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"ЦОД DataSpace, IXcellerate MOS5 (Москва)"
+EdgeЦентр,Москва,hq,https://edgecenter.ru/about,2026-12-02,high,"ул. Авиамоторная 10 к2, БЦ Авиа-Плаза"
+EdgeЦентр,,pop,https://edgecenter.ru/about,2026-12-02,low,"70+ точек присутствия на 3 континентах; города на about не перечислены"
+NGENIX,,hq,https://help.ngenix.net/user-docs/services/,2026-12-02,low,"ngenix.net недоступен (README); город не подтверждён"
+CDNvideo,Москва,hq,https://www.cdnvideo.ru/tariffs/cdn/,2026-12-02,medium,"Солянка 13/3с1 (футер, срез B); ООО СДН-ВИДЕО ИНН 7733728241"
+cdnnow!,Санкт-Петербург,hq,https://cdnnow.ru/about,2026-12-02,high,"ООО Кластер ИНН 7801639088, Санкт-Петербург"
+cdnnow!,Владивосток,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Владикавказ,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Екатеринбург,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Иркутск,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Красноярск,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Калининград,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Москва,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Мурманск,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Нижний Новгород,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Новосибирск,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Пермь,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Ростов-на-Дону,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Самара,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Санкт-Петербург,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Симферополь,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Ставрополь,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Тюмень,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Ульяновск,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Уфа,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Хабаровск,pop,https://cdnnow.ru/about,2026-12-02,high,
+cdnnow!,Чита,pop,https://cdnnow.ru/about,2026-12-02,high,
+DDoS-Guard,Ростов-на-Дону,hq,https://ddos-guard.ru/contacts,2026-12-02,high,"ул. Максима Горького 276; ООО ДДОС-ГВАРД"
+StormWall,,hq,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,2026-12-02,low,"stormwall.pro недоступен (README); город не подтверждён"
+Curator,,hq,https://cloud.ru/products/cloud-anti-ddos,2026-12-02,low,"curator.pro недоступен (README); город не подтверждён"
+Qrator,,hq,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,2026-12-02,low,"qrator.net недоступен (README); город не подтверждён"
+Servicepipe,,hq,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,2026-12-02,low,"servicepipe.ru недоступен (README); город не подтверждён"
+Variti,,hq,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,2026-12-02,low,"variti.net недоступен (README); город не подтверждён"
+Kinescope,,hq,https://kinescope.ru/pricing,2026-12-02,low,"ИНН 5010057284 (Московская область); город не установлен"
+Boomstream,,hq,https://boomstream.ru/pricing,2026-12-02,low,"город не снимался (бюджет fetch)"
+МТС Линк,,hq,https://mts-link.ru/tariffs/,2026-12-02,low,"бренд МТС; город не снимался (бюджет fetch)"
+Труконф,,hq,https://trueconf.ru/prices/server-price.html,2026-12-02,low,"город не снимался (бюджет fetch)"
+Beget,Санкт-Петербург,hq,https://beget.com/ru/about,2026-12-02,high,"площадь Карла Фаберже (schema.org)"
+Beget,Санкт-Петербург,dc,https://beget.com/ru/about,2026-12-02,high,"площадка СПб"
+Beget,Москва,dc,https://beget.com/ru/about,2026-12-02,high,"площадка Москва"
+Beget,Астана,dc,https://beget.com/ru/about,2026-12-02,high,"площадка Астана (KZ)"
+FirstVDS,,hq,https://firstvds.ru/products/vds_vps_hosting,2026-12-02,low,"firstvds.ru/about — 404; город не установлен"
+RuVDS.com,Москва,hq,https://ruvds.com/ru-rub/about,2026-12-02,high,"Цветной бульвар 26с1"
+RuVDS.com,Королёв,dc,https://ruvds.com/ru-rub/about,2026-12-02,high,"собственный ЦОД, ул. Пионерская 4"
+RuVDS.com,Казань,dc,https://ruvds.com/ru-rub/about,2026-12-02,high,
+RuVDS.com,Москва,dc,https://ruvds.com/ru-rub/about,2026-12-02,high,
+RuVDS.com,Санкт-Петербург,dc,https://ruvds.com/ru-rub/about,2026-12-02,high,
+RuVDS.com,Екатеринбург,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"Дата-центр ЕКБ"
+VDSina,Москва,hq,https://bo.nalog.gov.ru/,2026-12-02,medium,"ООО Хостинг-технологии ИНН 7721833428 (код 77 — Москва); ЦОД РФ/Нидерланды, города не раскрыты"
+AdminVPS,Москва,hq,https://bo.nalog.gov.ru/,2026-12-02,medium,"ООО АДМИНВПС ИНН 7708257630 (код 77 — Москва)"
+AdminVPS,,dc,https://adminvps.ru/,2026-12-02,low,"adminvps.ru — 403; локации VPS не сняты"
+Platformcraft,Москва,hq,https://bo.nalog.gov.ru/,2026-12-02,medium,"ООО ПК ИНН 7734690343 (код 77 — Москва)"
+VPSVille,Москва,hq,https://bo.nalog.gov.ru/organizations-card/9691067,2026-12-02,medium,"ООО ВПСВИЛЛЬ ИНН 7727286588 (код 77 — Москва)"
+Reg.ru,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"ЦОД Технополис (Москва)"
+Reg.ru,Санкт-Петербург,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"ЦОД Obit (Санкт-Петербург)"
+Reg.ru,,hq,https://www.reg.ru/about/,2026-12-02,low,"reg.ru/about — JS-редирект; город не подтверждён"
+SpaceWeb,Санкт-Петербург,hq,https://bo.nalog.gov.ru/,2026-12-02,medium,"ООО СпейсВэб ИНН 7813376370 (код 78 — Санкт-Петербург)"
+SpaceWeb,Санкт-Петербург,dc,https://sweb.ru/cloud/backup/,2026-12-02,high,"ЦОД СПб Tier III (срез D)"
+SpaceWeb,Москва,dc,https://sweb.ru/cloud/backup/,2026-12-02,high,"ЦОД Москва Tier III (срез D)"
+Hostland,,hq,https://www.hostland.ru/,2026-12-02,low,"город не снимался (бюджет fetch)"
+Спринтхост,,hq,https://sprinthost.ru/,2026-12-02,low,"город не снимался (бюджет fetch)"
+NetAngels,Екатеринбург,hq,https://bo.nalog.gov.ru/organizations-card/4802053,2026-12-02,high,"ООО Интернет-Про, Екатеринбург (срез C)"
+immers.cloud,Москва,hq,https://bo.nalog.gov.ru/,2026-12-02,medium,"ООО ДТЛ ИНН 9717073792 (код 97 — Москва); immers.cloud/contacts — 404"
+DataSpace,Москва,hq,https://www.dataspace.ru/,2026-12-02,high,"ул. Шарикоподшипниковская 13 стр 62"
+DataSpace,Москва,dc,https://www.dataspace.ru/,2026-12-02,high,"собственный ЦОД, Москва"
+IXcellerate,Москва,hq,https://www.ixcellerate.ru/,2026-12-02,high,"оператор сети ЦОД в Москве"
+IXcellerate,Москва,dc,https://www.ixcellerate.ru/,2026-12-02,high,"кампусы Moscow North, Moscow South, Vёshki"
+ВШК,,hq,https://vshk.ru/tarify-i-uslugi/colocation/,2026-12-02,low,"город не снимался (бюджет fetch)"
+Евробайт,,hq,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,low,"город не снимался (бюджет fetch)"
+Maxiplace,,hq,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,low,"город не снимался (бюджет fetch)"
+Clodo,,hq,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,low,"город не снимался (бюджет fetch)"
+CloudX,,hq,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,low,"город не снимался (бюджет fetch)"
+PT AF,,hq,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,2026-12-02,low,"Positive Technologies; город не снимался (бюджет fetch)"
+Киберпротект,,hq,https://go.cyberprotect.ru/products/backup/,2026-12-02,low,"город не снимался (бюджет fetch)"
+Флант / Deckhouse,,hq,https://deckhouse.ru/products/kubernetes-platform/,2026-12-02,low,"город не снимался (бюджет fetch)"
+ICL Services,,hq,https://icl.ru/directions/servisno-produktovyy-klaster/icl-services/,2026-12-02,low,"город не снимался (бюджет fetch)"
+КРОК,,hq,https://www.croc.ru/,2026-12-02,low,"город не снимался (бюджет fetch)"
+Ланит,,hq,https://www.lanit.ru/,2026-12-02,low,"город не снимался (бюджет fetch)"
+Cloud4Y,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"ЦОД Nord4, M8 (Москва)"
+Cloud4Y,Стамбул,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"ЦОД Teknotel (Стамбул)"
+LanCloud,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"ЦОД DataSpace (Москва)"
+LanCloud,Алматы,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"ЦОД Sairam (Алматы)"
+CorpSoft24,Москва,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,medium,"ЦОД DataLine, М9 (Москва)"
+CorpSoft24,Хабаровск,dc,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,2026-12-02,high,"ЦОД Хабаровск"

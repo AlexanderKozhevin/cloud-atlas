@@ -1,0 +1,88 @@
+brand,group,legal_entity,confidence,source_url,segments
+Yandex Cloud,Яндекс,ООО «Яндекс.Облако»,high,https://yandex.cloud/ru/docs/compute/pricing,ai;backup;cdn;db;ddos;dns;gpu;k8s;metal;net;storage;video;vm;volumes;waf
+Cloud.ru,Сбер,ООО «Облачные технологии»,high,https://cdn.cloud.ru/docs/legal/tariffs/evolution/future-version/evolution-compute.pdf,ai;backup;cdn;db;ddos;dns;gpu;k8s;metal;net;ops;storage;vm;volumes;waf
+VK Cloud,VK,,medium,https://cloud.vk.ru/cloud-servers/,db;ddos;dns;k8s;metal;net;ops;storage;vm;waf
+MWS,МТС,,high,https://mws.ru/docs/cloud-platform/about/general/mws-cloud-platform-pricing.html,ai;backup;cdn;db;ddos;gpu;k8s;net;storage;vm;volumes;waf
+Selectel,Selectel,,high,https://selectel.ru/prices/,backup;cdn;colo;db;ddos;dns;gpu;k8s;metal;net;private;storage;vm;volumes;waf
+M1Cloud,Selectel,ООО «Стек Групп»,high,https://investors.selectel.ru/selectel-soobshhaet-o-priobretenii-oblachnogo-provajdera-m1cloud/,colo;vm
+Т1 Облако,Т1,,medium,https://t1-cloud.ru/,gpu;k8s;storage;vm
+Softline,Softline,,medium,https://cloud.softline.ru/services/vpsvds-v-oblake-softline-cloud/,ai;k8s;ops;storage;vm;vps
+beeline cloud,ВымпелКом,ООО «Датафорт»,medium,https://cloud.beeline.ru/cloud-services/cloud-compute/,k8s;ops;storage;vm
+Timeweb Cloud,Timeweb,,high,https://timeweb.cloud/services/cloud-servers,backup;cdn;db;ddos;gpu;k8s;metal;net;shared;storage;vm;vps;waf
+RCloud by 3data,3data,,medium,https://rcloud.ru/,k8s;vm
+RTCloud,Ростелеком,ООО «Ртклауд»,low,https://www.rtcloud.ru/,k8s;vm
+Турбо Облако,Ростелеком,ООО «ТУРБО»,high,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,ai;backup;db;gpu;k8s;ops;storage;vm
+МегаФон Облако,МегаФон,,low,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vm
+Linx Cloud,,,low,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vm
+Servers.ru,,ООО «Единая Сеть»,medium,https://www.servers.ru/,metal
+K2 Cloud,К2Тех,,medium,https://k2.cloud/,k8s;ops;storage;vm
+ITGLOBAL.COM,ITGLOBAL.COM,,low,https://itglobal.com/,vm
+Айтеко.Cloud,Айтеко,,high,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vm
+Cloud4Y,Cloud4Y,,high,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vm
+Oxygen,Oxygen,ООО «О2 Клауд»,high,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vm
+LanCloud,LanCloud,,high,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vm
+CorpSoft24,CorpSoft24,,high,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vm
+ProCloud,ProCloud,ООО «Проклауд»,high,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vm
+Nubes,Nubes,,high,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vm
+EdgeЦентр,,ООО «ЭджЦентр» ИНН 7704848336,high,https://edgecenter.ru/cdn/price,backup;cdn;conf;db;ddos;dns;k8s;metal;net;ops;private;qa;storage;video;vm;volumes;vps;waf
+NGENIX,,,medium,https://help.ngenix.net/user-docs/services/,cdn;ddos;dns;storage;waf
+CDNvideo,,ООО «СДН-ВИДЕО» ИНН 7733728241,high,https://www.cdnvideo.ru/tariffs/cdn/,cdn;ddos;storage;video;vm;waf
+cdnnow!,,ООО «Кластер» ИНН 7801639088,high,https://cdnnow.ru/support/about-cdn-plans/,cdn;colo;metal;storage;video;vps
+DDoS-Guard,,,high,https://ddos-guard.ru/web-protection,ddos;dns;waf
+StormWall,,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,ddos
+Curator,,,medium,https://cloud.ru/products/cloud-anti-ddos,ddos;waf
+Qrator,,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,ddos
+Servicepipe,,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,ddos
+Variti,,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,ddos
+Kinescope,,ООО «Кинескоп» ИНН 5010057284,medium,https://kinescope.ru/pricing,conf;video
+Boomstream,,,high,https://boomstream.ru/pricing,conf;video
+МТС Линк,МТС,,high,https://mts-link.ru/tariffs/,conf
+Труконф,,,high,https://trueconf.ru/prices/server-price.html,conf
+Beget,,ООО «Бегет» ИНН 7801451618,high,https://beget.com/ru/cloud/cdn,cdn;db;gpu;k8s;metal;shared;storage;vps
+SpaceWeb,,ООО «СпейсВэб» ИНН 7813376370,high,https://sweb.ru/cloud/DDoS-protection/,backup;db;ddos;k8s;shared;vps
+PT AF,Positive Technologies,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,waf
+Nemesida WAF,,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,waf
+SolidLab,,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,waf
+WebProbe,,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,ddos
+BI.ZONE,,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,ddos
+Kaspersky,Лаборатория Касперского,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,ddos
+Solar,ГК Солар,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,ddos
+Ростелеком,Ростелеком,,medium,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf,ddos
+FirstVDS,,,medium,https://firstvds.ru/products/vds_vps_hosting,backup;storage;vps
+RuVDS.com,,,medium,https://ruvds.com/ru-rub,metal;storage;vps
+VDSina,,ООО «Хостинг-технологии» ИНН 7721833428,medium,https://www.vdsina.ru/,gpu;metal;vps
+AdminVPS,,ООО «АДМИНВПС» ИНН 7708257630,medium,https://adminvps.ru/,shared;vps
+Platformcraft,,ООО «ПК» ИНН 7734690343,medium,https://platformcraft.ru/,vm
+VPSVille,,ООО «ВПСВИЛЛЬ» ИНН 7727286588,low,https://bo.nalog.gov.ru/organizations-card/9691067,vps
+NetAngels,,ООО «Интернет-Про» ИНН 6671142678,medium,https://netangels.ru/,gpu;vps
+Hostland,,,medium,https://www.hostland.ru/,shared;vps
+Спринтхост,,,low,https://sprinthost.ru/,shared
+Рег.ру / Рег.облако,,,medium,https://reg.cloud/support/cloud/billing/stoimost-uslug-paas-v-regoblake,storage;vps
+immers.cloud,,ООО «ДТЛ» ИНН 9717073792,high,https://immers.cloud/,gpu;vps
+ВШК,,ООО «Корпоративный партнер»,high,https://vshk.ru/tarify-i-uslugi/colocation/,colo
+Русоникс,,ООО «Астра Облако»,high,https://www.rusonyx.ru/s3/,storage
+DataSpace,,,medium,https://www.dataspace.ru/,colo;k8s
+IXcellerate,,,medium,https://www.ixcellerate.ru/,colo
+3data / RCloud,,,low,https://3data.ru/,colo
+Ростелеком ЦОД / RTCloud,,,low,https://rt-dc.ru/,colo
+Евробайт,,,low,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vps
+Maxiplace,,,low,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vps
+4vps,,,low,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vps
+VMLand,,,low,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vps
+Airnode,,,low,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vps
+Clodo,,,low,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vps
+CloudX,,,low,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vps
+Hyperhost,,,low,https://www.cnews.ru/reviews/oblachnye_servisy_2025/review_table/d3db970d9d8f46e00fb6adc92249027124c2c701,vps
+ЦМУ реестр хостинга,,,high,https://noc.gov.ru/documents/270/Публичныи_отчет_маи_2025_итог_правки_27_06.pdf#page=16,shared
+StatOnline,,,medium,https://statonline.ru/metrics/hosting_vps_dedic?month=2025-12&tld=ru,shared
+Флант / Deckhouse,,,medium,https://deckhouse.ru/products/kubernetes-platform/,k8s
+ITglobal.com,,,medium,https://www.itglobal.com/ru-ru/services/platform-services/storage/,ops;storage;vm
+Облакотека,,,medium,https://oblakoteka.ru/s3,storage
+Рег.ру,,,medium,https://img.reg.ru/faq/poryadok_predostavleniya_servisa-obyektnoe_hranilishche_s3_20012026-1.pdf,storage
+Киберпротект,,,medium,https://go.cyberprotect.ru/products/backup/,backup
+ICL Services,,,medium,https://icl.ru/directions/servisno-produktovyy-klaster/icl-services/,ops;qa
+SimbirSoft,,,medium,https://www.simbirsoft.com/,qa
+Перфоманс Лаб,,,medium,https://www.performance-lab.ru/nagruzochnoe-testirovanie,qa
+КРОК,,,low,https://www.croc.ru/,ops
+Ланит,,,low,https://www.lanit.ru/,ops
+Сбер GigaChat API,Сбер,,low,https://developers.sber.ru/gigachat/api/pricing,ai

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101110" />
+    <meta name="color-scheme" content="dark" />
+    <title>Cloud Atlas · Облачный рынок России</title>
+    <meta
+      name="description"
+      content="Открытые данные о рынке облаков, инфраструктуре, провайдерах и ценах в России и мире."
+    />
+    <link rel="icon" href="assets/atlas.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="osint.css?v=20261203-atlas1" />
+    <script type="module" src="ui.mjs?v=20261203-atlas1"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">К содержанию</a>
+    <div class="shell">
+      <aside class="rail" id="rail">
+        <a class="wordmark" href="#overview" aria-label="Cloud Atlas — обзор"
+          ><img alt="" src="assets/atlas.svg" width="31" height="31" />Cloud Atlas</a
+        >
+        <div class="rail-label">Разделы атласа</div>
+        <nav id="navigation" aria-label="Разделы атласа"></nav>
+        <div class="rail-bottom">
+          <span class="edition-dot"></span>
+          <div><strong>Срез каталога</strong><time datetime="2026-12-02">02 декабря 2026</time></div>
+        </div>
+      </aside>
+      <button id="veil" aria-label="Закрыть навигацию" hidden></button>
+      <div class="workspace">
+        <header class="topbar">
+          <button
+            id="nav-open"
+            class="icon-btn mobile-only"
+            aria-label="Открыть навигацию"
+            aria-expanded="false"
+          ></button>
+          <div class="crumb"><span>Cloud Atlas</span><i>/</i><b id="crumb">Обзор</b></div>
+          <button class="quick-search" id="search-open">
+            <span class="search-icon"></span><span>Найти участника</span><kbd>/</kbd>
+          </button>
+        </header>
+        <main id="content" tabindex="-1"></main>
+        <footer class="page-footer">
+          <span>Cloud Atlas</span> <span>Исследование по открытым источникам</span
+          ><a href="#sources">Источники и методика ↗</a>
+        </footer>
+      </div>
+    </div>
+    <dialog id="detail" aria-labelledby="modal-title">
+      <div class="dialog-frame"><div id="modal-body"></div></div>
+    </dialog>
+    <div id="tooltip" class="tooltip" hidden role="tooltip"></div>
+    <noscript
+      >Для интерактивного атласа включите JavaScript.
+      <a href="./research/rf-market/offers-full.csv">Скачать каталог</a></noscript
+    >
+  </body>
+</html>

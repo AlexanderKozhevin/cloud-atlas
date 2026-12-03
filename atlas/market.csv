@@ -1,0 +1,21 @@
+id,parent,label,period,geo,value,unit,status,scope,source
+public,,Все публичные облака,2025,РФ,382.6,млрд ₽ без НДС,оценка,Внешние покупки IaaS + PaaS + SaaS в номинальных рублях; стр. 4 и 25,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+core,public,Публичные IaaS + PaaS,2025,РФ,134.7,млрд ₽ без НДС,расчёт,96.0 + 38.7; две взаимоисключающие строки одной методики,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+iaas,core,IaaS,2025,РФ,96.0,млрд ₽ без НДС,оценка,Рост 28.7% к 2024 году; стр. 27,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+vm,iaas,Виртуальные серверы,2025,РФ,49.6,млрд ₽ без НДС,оценка,Virtual Server; стр. 27,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+storage,iaas,Инфраструктурное хранение,2025,РФ,24.4,млрд ₽ без НДС,оценка,S3 + BaaS + прочие инфраструктурные сервисы хранения; стр. 27,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+metal,iaas,Bare Metal,2025,РФ,11.3,млрд ₽ без НДС,оценка,Физические серверы; стр. 27,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+gpu,iaas,GPU-серверы,2025,РФ,8.2,млрд ₽ без НДС,оценка,Виртуальные и физические GPU вместе; стр. 27,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+iaas_left,iaas,Сети и прочее,2025,РФ,2.5,млрд ₽ без НДС,расчёт,96.0 − 49.6 − 24.4 − 11.3 − 8.2; остаток на округлённых исходных числах,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+paas,core,PaaS,2025,РФ,38.7,млрд ₽ без НДС,оценка,Рост 29.3% к 2024 году; стр. 31,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+k8s,paas,Managed Kubernetes,2025,РФ,13.1,млрд ₽ без НДС,оценка,Цена управления плюс ресурсы рабочих узлов; стр. 31,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+db,paas,Управляемые БД,2025,РФ,9.5,млрд ₽ без НДС,оценка,DBaaS; уточнённые значения стр. 25,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+ai,paas,AI/ML как сервис,2025,РФ,9.4,млрд ₽ без НДС,оценка,Платформы и API; стр. 25 и 31,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+paas_left,paas,Прочие PaaS,2025,РФ,6.7,млрд ₽ без НДС,расчёт,38.7 − 13.1 − 9.5 − 9.4; округление,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+saas,public,SaaS,2025,РФ,247.9,млрд ₽ без НДС,оценка,Весь SaaS вынесен за границы ядра; стр. 25,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+cdn25,,CDN,2025,РФ,3.70,млрд ₽,обратный расчёт,4.4 / 1.189 = 3.70; база из ноябрьского прогноза MWS с округлением; режим НДС источником не указан,https://www.kommersant.ru/doc/9111031
+cdn26,,CDN,2026,РФ,4.4,млрд ₽,прогноз,Прогноз MWS в ноябре 2026; +18.9% год к году,https://www.kommersant.ru/doc/9111031
+cdn27,,CDN,2027,РФ,5.1,млрд ₽,прогноз,Прогноз MWS в ноябре 2026,https://www.kommersant.ru/doc/9111031
+security,,WAF и Anti-DDoS,2025,РФ,11,млрд ₽,предварительная оценка,Продукты плюс сервисы; +19% год к году; режим НДС не указан,https://www.n4a.info/_files/ugd/dd3931_33510143d974477a86f956e9a98450c4.pdf
+hosts,,Провайдеры в реестре хостинга,2025-05-31,РФ,498,организаций,реестр,Исторический срез Роскомнадзора на 31 мая; участники могут работать в нескольких сегментах,https://noc.gov.ru/documents/270/Публичныи_отчет_маи_2025_итог_правки_27_06.pdf#page=16
+world,,Облачные инфраструктурные услуги,2026-Q3,мир,167.7,млрд USD за квартал,оценка,Synergy; IaaS + PaaS + hosted private cloud; +55% год к году,https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion

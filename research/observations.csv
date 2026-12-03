@@ -1,0 +1,55 @@
+entity,scope,period,metric,value,unit,evidence,source_url
+ВПСВИЛЛЬ,юрлицо целиком,2023,Выручка,48095,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/9691067
+ВПСВИЛЛЬ,юрлицо целиком,2023,Чистая прибыль,6008,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/9691067
+ВПСВИЛЛЬ,юрлицо целиком,2024,Выручка,58414,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/9691067
+ВПСВИЛЛЬ,юрлицо целиком,2024,Чистая прибыль,8229,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/9691067
+ВПСВИЛЛЬ,юрлицо целиком,2025,Выручка,61018,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/9691067
+ВПСВИЛЛЬ,юрлицо целиком,2025,Чистая прибыль,9404,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/9691067
+ДТЛ / immers.cloud,юрлицо целиком,2023,Выручка,100495,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/10851830
+ДТЛ / immers.cloud,юрлицо целиком,2023,Чистая прибыль,22604,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/10851830
+ДТЛ / immers.cloud,юрлицо целиком,2024,Выручка,154970,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/10851830
+ДТЛ / immers.cloud,юрлицо целиком,2024,Чистая прибыль,3547,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/10851830
+ДТЛ / immers.cloud,юрлицо целиком,2025,Выручка,195928,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/10851830
+ДТЛ / immers.cloud,юрлицо целиком,2025,Чистая прибыль,10455,тыс. RUB,отчётность,https://bo.nalog.gov.ru/organizations-card/10851830
+AHD,РФ / публичное облако / IaaS+PaaS+SaaS,2025,Объём рынка,383,млрд RUB,оценка исследователя,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+AHD,РФ / публичное облако / IaaS,2025,Объём рынка,96,млрд RUB,оценка исследователя,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+AHD,РФ / публичное облако / PaaS,2025,Объём рынка,39,млрд RUB,оценка исследователя,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+AHD,РФ / публичное облако / SaaS,2025,Объём рынка,248,млрд RUB,оценка исследователя,https://apple-hills.com/ru/reports/cloud-market-russia-2026
+IDC и AHD,Казахстан / публичное облако / IaaS+PaaS+SaaS,2022,Объём рынка,59.3,млрд KZT,оценка исследователя,https://apple-hills.com/ru/reports/cloud-study-kazakhstan-2026
+IDC и AHD,Казахстан / публичное облако / IaaS+PaaS+SaaS,2025,Объём рынка,117.6,млрд KZT,оценка исследователя,https://apple-hills.com/ru/reports/cloud-study-kazakhstan-2026
+Synergy,мир / IaaS+PaaS+hosted private cloud,2026-Q3,Объём рынка,167.7,млрд USD,оценка исследователя,https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion
+Synergy,США / доля мирового рынка инфраструктуры,2026-Q3,Доля,44,%,оценка исследователя,https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion
+Selectel,группа,2026-9M,Выручка,15.9,млрд RUB,отчёт эмитента,https://investors.selectel.ru/selectel-obyavlyaet-finansovye-rezultaty-po-itogam-9-mesyacev-2026-goda/
+Selectel,группа,2026-9M,Чистая прибыль,2.8,млрд RUB,отчёт эмитента,https://investors.selectel.ru/selectel-obyavlyaet-finansovye-rezultaty-po-itogam-9-mesyacev-2026-goda/
+Selectel,группа,2026-9M,Капитальные затраты,11.4,млрд RUB,отчёт эмитента,https://investors.selectel.ru/selectel-obyavlyaet-finansovye-rezultaty-po-itogam-9-mesyacev-2026-goda/
+Selectel,группа,2026-9M,Скорректированный свободный денежный поток,-7.1,млрд RUB,отчёт эмитента,https://investors.selectel.ru/selectel-obyavlyaet-finansovye-rezultaty-po-itogam-9-mesyacev-2026-goda/
+DHH,cloud hosting / Все страны,2025,Выручка,9,млн EUR,данные компании,https://www.dhh.international/cloud-hosting/
+DHH,cloud hosting / Словения,2025,Выручка,2.6,млн EUR,данные компании,https://www.dhh.international/cloud-hosting/
+DHH,cloud hosting / Хорватия,2025,Выручка,2.3,млн EUR,данные компании,https://www.dhh.international/cloud-hosting/
+DHH,cloud hosting / Сербия,2025,Выручка,0.3,млн EUR,данные компании,https://www.dhh.international/cloud-hosting/
+DHH,группа,2025,Выручка,41.8,млн EUR,отчёт группы,https://www.dhh.international/the-board-of-directors-of-dhh-s-p-a-examined-and-approved-the-draft-statutory-financial-statements-as-well-as-the-group-consolidated-financial-statements-at-31-december-2025/
+DHH,группа,2025,Чистая прибыль,4.6,млн EUR,отчёт группы,https://www.dhh.international/the-board-of-directors-of-dhh-s-p-a-examined-and-approved-the-draft-statutory-financial-statements-as-well-as-the-group-consolidated-financial-statements-at-31-december-2025/
+Backblaze,B2,2025,Выручка,79.9,млн USD,отчёт эмитента,https://ir.backblaze.com/news/news-details/2026/Backblaze-Announces-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx
+Backblaze,группа,2025,Выручка,145.8,млн USD,отчёт эмитента,https://ir.backblaze.com/news/news-details/2026/Backblaze-Announces-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx
+Backblaze,группа,2025,Чистая прибыль,-25.6,млн USD,отчёт эмитента,https://ir.backblaze.com/news/news-details/2026/Backblaze-Announces-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx
+Nebius,AI Cloud,2026-Q3,Выручка,973.8,млн USD,письмо акционерам,https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf#page=14
+Nebius,AI Cloud,2026-Q3,Рост выручки к тому же кварталу прошлого года,643,%,письмо акционерам,https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf#page=14
+CDN77,компания,2025,Выручка,218,млн USD,сообщение компании,https://www.cdn77.com/about-us
+Runpod,компания,2026-01,ARR,120,млн USD,сообщение компании,https://www.runpod.io/press/runpod-325m-arr-new-cfo
+Runpod,компания,2026-10,ARR / превышенный порог,325,млн USD,сообщение компании,https://www.runpod.io/press/runpod-325m-arr-new-cfo
+CoreWeave,группа,2025,Доля Microsoft в выручке,67,%,10-K / приблизительно,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm
+CoreWeave,группа,2026-Q3,Чистая прибыль,-709,млн USD,отчёт эмитента,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm
+МЭА,все ЦОД / мир,2025,Потребление электроэнергии,485,ТВт·ч,оценка,https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary
+МЭА,все ЦОД / мир,2030,Потребление электроэнергии,950,ТВт·ч,прогноз,https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary
+DE-CIX,Стамбул / одна точка обмена,2025-07-30,Превышенный порог пика,500,Гбит/с,измерение оператора,https://www.de-cix.net/en/about-de-cix/media/press-releases/de-cix-istanbul-reaches-new-traffic-peak-in-its-anniversary-year
+DE-CIX,Франкфурт,2025,Объём трафика,48,ЭБ,измерение оператора,https://www.de-cix.net/en/about-de-cix/media/press-releases/de-cix-global-data-traffic-volume-hits-record-breaking-79-exabytes-at-internet-exchanges-in-2025
+CoreWeave,группа,2023,Выручка,229,млн USD,10-K,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm
+CoreWeave,группа,2024,Выручка,1915,млн USD,10-K,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm
+CoreWeave,группа,2025,Выручка,5131,млн USD,10-K,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm
+CoreWeave,группа,2025-Q3,Выручка,1365,млн USD,отчёт эмитента,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm
+CoreWeave,группа,2026-Q3,Выручка,3661,млн USD,отчёт эмитента,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm
+bunny.net,Standard EU и Северная Америка,2026-12-02,Розничный тариф CDN,0.01,USD/GB,тариф на дату просмотра,https://bunny.net/pricing/cdn/
+bunny.net,Standard Азия и Океания,2026-12-02,Розничный тариф CDN,0.03,USD/GB,тариф на дату просмотра,https://bunny.net/pricing/cdn/
+bunny.net,Standard Южная Америка,2026-12-02,Розничный тариф CDN,0.045,USD/GB,тариф на дату просмотра,https://bunny.net/pricing/cdn/
+bunny.net,Standard Ближний Восток и Африка,2026-12-02,Розничный тариф CDN,0.06,USD/GB,тариф на дату просмотра,https://bunny.net/pricing/cdn/
+bunny.net,Volume / первые 500 ТБ,2026-12-02,Розничный тариф CDN,0.005,USD/GB,тариф на дату просмотра,https://bunny.net/pricing/cdn/
